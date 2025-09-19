@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ENCRYPTION_DEMO
+    username: postgres
+    password: Groot@123
+    driver-class-name: org.postgresql.Driver
+
+  application:
+    name: EncriptionAndDecryptionAES
+
+  jpa:
+    hibernate:
+      ddl-auto: update  # or 'none', 'validate', 'create', 'create-drop' depending on your needs
+    show-sql: true  # To show SQL queries in the log
+
+server:
+  port: 9000
+
+aes:
+  encryption:
+    key: MyUltraSecretKey1234567890123456
+
+
+
